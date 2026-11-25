@@ -102,7 +102,6 @@
       "mcp__atlassian__getJiraIssue"
     ],
     "deny": [
-      "Bash(curl *)",
       "Bash(wget *)",
       "Bash(sudo *)",
       "Bash(git branch -d *)",
@@ -159,6 +158,7 @@
       "Edit(~/.aws/**)"
     ],
     "ask": [
+      "Bash(curl *)",
       "Bash(git checkout *)",
       "Bash(git switch *)",
       "Bash(git push *)",
